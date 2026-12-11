@@ -10,8 +10,8 @@ static void on_signal(int) { endwin(); std::exit(1); }
 // Screen indices: borders at 0 and WIDTH / HEIGHT.
 // Total drawn cells: (WIDTH+1) x (HEIGHT+1) = 21 x 11.
 // Interior playable cells: 1..WIDTH-1 x 1..HEIGHT-1 = 19 x 9.
-constexpr int WIDTH  = 50;   // rightmost border column index
-constexpr int HEIGHT = 50;   // bottom border row index
+constexpr int WIDTH  = 20;   // rightmost border column index
+constexpr int HEIGHT = 10;   // bottom border row index
 
 constexpr int GW = WIDTH  - 1;   // interior width  (19)
 constexpr int GH = HEIGHT - 1;   // interior height (9)
