@@ -5,7 +5,6 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-set(CURSES_NEED_NCURSES TRUE)
 find_package(Curses REQUIRED)
 
 add_executable(snake src/main.cpp)

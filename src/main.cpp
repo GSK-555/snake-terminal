@@ -1,4 +1,8 @@
+#if __has_include(<ncurses.h>)
 #include <ncurses.h>
+#else
+#include <curses.h>
+#endif
 #include <array>
 #include <cstdlib>
 #include <ctime>
